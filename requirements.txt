@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pytesseract
+pillow
+python-dotenv
+motor
+openai
+bson
